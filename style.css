@@ -1,0 +1,70 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: shery1;
+}
+html, body{
+    height: 100%;
+    width: 100%;
+}
+@font-face {
+    font-family: shery1;
+    src: url(./font1.woff2);
+}
+main{
+    height: 100%;
+    width: 100%;
+    background-color: blanchedalmond;
+    padding: 50px;
+    padding-top: 15%;
+    background-image: url(./ipl-bg.jpg);
+    background-size: cover;
+    display: flex;
+    gap: 50px;
+    flex-wrap: nowrap;
+    overflow: auto;
+}
+
+.card{
+    height: 300px;
+    width: 220px;
+    background-color: rgb(180, 101, 101);
+    border-radius: 20px;
+    overflow: hidden;
+    position: relative;
+    border: 2px solid #dadada;
+    transition: all 0.4s ease;
+    flex-shrink: 0;
+}
+.card img{
+    height: 100%;
+    width: 100%;
+    object-fit: cover;
+}
+.card div{
+    height: 30%;
+    width: 100%;
+    background: linear-gradient(transparent, rgb(255, 255, 255));
+    position: absolute;
+    bottom: -30%;
+    padding: 10px;
+    padding-top: 25px;
+    display: flex;
+    justify-content: space-between;
+   
+}
+.card:hover div{
+    bottom: 0;
+}
+.card:hover{
+    scale: 1.2;
+}
+.card h3{
+    color: rgb(0, 0, 0);
+    font-size: 12px;
+    font-weight: 600;
+}
+.card i{
+    font-size: 20px;
+}
